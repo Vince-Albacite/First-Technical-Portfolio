@@ -1,0 +1,49 @@
+/* Design tokens: every repeated value lives here. */
+:root {
+  /* Palette: original 60-30-10-5 scheme, shifted from pink toward purple */
+  --color_bg: #f3edfa;
+  --color_surface: #ffffff;
+  --color_primary: #5f3a9e;
+  --color_primary_light: #8157c4;
+  --color_primary_dark: #2b1747;
+  --color_accent_pink: #ffdeff;
+  --color_accent_soft: #e6dbf6;
+  --color_border: #d8c9ee;
+  --color_text: #2b1747;
+  --color_text_muted: #5a4a73;
+  --color_on_primary: #ffffff;
+  --color_error: #b3261e;
+
+  /* Font style 1: titles and section titles. Font style 2: content (smaller). */
+  --font_title: "Courier New", Courier, monospace;
+  --font_body: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --size_title_xl: 3rem;
+  --size_title_lg: 2rem;
+  --size_title_md: 1.5rem;
+  --size_title_sm: 1.125rem;
+  --size_body: 1rem;
+  --size_small: 0.875rem;
+
+  /* Spacing, shape and sizing */
+  --space_xs: 6px;
+  --space_sm: 10px;
+  --space_md: 18px;
+  --space_lg: 26px;
+  --space_xl: 50px;
+  --radius_md: 8px;
+  --size_target: 48px;
+  --width_content: 960px;
+  --width_text: 680px;
+  --width_form: 560px;
+  --border_card: 1px solid var(--color_border);
+  --shadow_nav: 0 2px 6px rgba(43, 23, 71, 0.2);
+  --transition_fast: 0.15s ease;
+}
+
+@media (max-width: 600px) {
+  :root {
+    --size_title_xl: 2.125rem;
+    --size_title_lg: 1.75rem;
+    --size_title_md: 1.25rem;
+  }
+}

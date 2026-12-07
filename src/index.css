@@ -1,0 +1,8 @@
+@import "./styles/Variables.css";
+@import "./styles/Base.css";
+@import "./styles/Layout.css";
+@import "./styles/Components.css";
+@import "./styles/Home.css";
+@import "./styles/Projects.css";
+@import "./styles/About.css";
+@import "./styles/Contact.css";

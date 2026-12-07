@@ -1,0 +1,17 @@
+/* About: section spacing and skill group titles. */
+.page-about h2 {
+  margin-top: var(--space_lg);
+}
+
+.page-about h3 {
+  margin-top: var(--space_md);
+}
+
+.page-about ul + hr {
+  display: none;
+}
+
+.page-about p{
+  max-width: none;
+  text-align: justify;
+}

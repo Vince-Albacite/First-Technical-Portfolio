@@ -1,0 +1,17 @@
+/* Projects: title row on top, cards in a responsive grid, no outer panel. */
+.page-projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: var(--space_md);
+  align-content: start;
+  padding-right: 0;
+  padding-left: 0;
+  border: 0;
+  background: none;
+}
+
+.page-projects h1,
+.page-projects hr {
+  grid-column: 1 / -1;
+  margin: 0;
+}

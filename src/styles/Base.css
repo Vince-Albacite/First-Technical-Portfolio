@@ -1,0 +1,73 @@
+/* Reset and element defaults. No component or page rules here. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font_body);
+  font-size: var(--size_body);
+  line-height: 1.6;
+  color: var(--color_text);
+  background-color: var(--color_bg);
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 var(--space_sm);
+  font-family: var(--font_title);
+  line-height: 1.25;
+  color: var(--color_primary);
+}
+
+h1 {
+  font-size: var(--size_title_lg);
+}
+
+h2 {
+  font-size: var(--size_title_md);
+}
+
+h3 {
+  font-size: var(--size_title_sm);
+}
+
+p {
+  margin: 0 0 var(--space_md);
+}
+
+hr {
+  margin: var(--space_md) 0;
+  border: 0;
+  border-top: 1px solid var(--color_border);
+}
+
+a, a:visited {
+  color: var(--color_border);
+}
+
+a:hover {
+  color: var(--color_primary_text);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color_primary_light);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+  }
+}

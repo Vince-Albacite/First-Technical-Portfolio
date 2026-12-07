@@ -1,0 +1,9 @@
+/* Contact: tight info lines and a form capped for comfortable line length. */
+.page-contact p {
+  margin-bottom: var(--space_xs);
+}
+
+.page-contact .form {
+  max-width: var(--width_form);
+  margin: 0 auto;
+}
