@@ -134,3 +134,11 @@
 .spacer{
   margin: var(--space_xs) 0;
 }
+
+.card h3 a, .card h3 a:visited {
+  color: var(--color_primary_text);
+}
+
+.card h3 a:hover {
+  color: var(--color_border);
+}
